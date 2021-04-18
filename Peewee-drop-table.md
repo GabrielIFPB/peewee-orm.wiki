@@ -15,8 +15,10 @@ class Note(peewee.Model):
     class Meta:
 
         database = db
-        db_table = 'notes'
+        db_table = 'nota'
 
 
 Note.drop_table()
 ```
+
+O exemplo deleta a tabela a nota.
