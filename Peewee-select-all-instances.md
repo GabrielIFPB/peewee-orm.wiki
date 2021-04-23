@@ -17,7 +17,7 @@ class Nota(peewee.Model):
         db_table = 'nota'
 
 
-notas = NOta.select()
+notas = Nota.select()
 
 for nota in notas:
     print('{} on {}'.format(nota.text, nota.created))
